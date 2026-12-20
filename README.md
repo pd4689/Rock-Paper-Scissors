@@ -2,7 +2,7 @@
 <p>
 Hello, this is my first project I have ever created.
 <br>
-giI made this during my learning of the fundamentals.
+I made this during my learning of the fundamentals.
 <br>
 The name of this project is - "Rock Paper Scissors".
 <br>
@@ -25,7 +25,7 @@ Features-
 <br>
 1.Contains an easy to use interface.
 <br>
-2.Generates random colors with some animations to make the interfance fun to use.
+2.Generates random colors every few seconds with some animations to make the interfance fun to use.
 <br>
 3.A simple score area designed to check the score with ease.
 <br>
