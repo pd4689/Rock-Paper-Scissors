@@ -28,7 +28,7 @@ These are available in the format of "png".
 <br>
 1. Contains an easy to use interface.
 <br>
-2. Generates random colors every few seconds with some animations to make the interfance fun to use.
+2. Generates random colors every few seconds with some animations to make the interface fun to use.
 <br>
 3. A simple score area designed to check the score with ease.
 <br>
