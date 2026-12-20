@@ -7,6 +7,7 @@ I made this during my learning of the fundamentals.
 The name of this project is - "Rock Paper Scissors".
 <br>
 <br>
+## Files Used ~
 This was made with the help of-
 <br>
 1."Index.html"
@@ -21,17 +22,17 @@ These are available in the format of "png".
 <br>
 <br>
 <p>
-Features-
+## Features ~
 <br>
-1.Contains an easy to use interface.
+1. Contains an easy to use interface.
 <br>
-2.Generates random colors every few seconds with some animations to make the interfance fun to use.
+2. Generates random colors every few seconds with some animations to make the interfance fun to use.
 <br>
-3.A simple score area designed to check the score with ease.
+3. A simple score area designed to check the score with ease.
 <br>
-4.A fair and unique match experience with the opponent(which is computer).
+4. A fair and unique match experience with the opponent(which is computer).
 <br>
 </p>
 <p>
-THANK YOU for reading this introduction.
+*Thank you for checking out my first project!*
 </p>
