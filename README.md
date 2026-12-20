@@ -7,6 +7,7 @@ I made this during my learning of the fundamentals.
 The name of this project is - "Rock Paper Scissors".
 <br>
 <br>
+
 ## Files Used ~
 This was made with the help of-
 <br>
@@ -22,6 +23,7 @@ These are available in the format of "png".
 <br>
 <br>
 <p>
+
 ## Features ~
 <br>
 1. Contains an easy to use interface.
